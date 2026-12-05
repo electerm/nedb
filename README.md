@@ -5,8 +5,6 @@
 
 **Embedded persistent or in memory database for Node.js, nw.js, Electron, 100% JavaScript, no binary dependency**. API is a subset of MongoDB's and it's <a href="#speed">plenty fast</a>.
 
-[Electerm documentation](https://docs.electerm.org)
-
 ## About this Fork
 
 This fork specially for electerm use, removed async/underscore for smaller size
